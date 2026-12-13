@@ -1,0 +1,8 @@
+scp -i "housing-key.pem" -r Exp16 ubuntu@<PUBLIC_IP>:~/
+
+
+ssh -i "housing-key.pem" ubuntu@<PUBLIC_IP>
+
+cd Exp16
+
+ls -la

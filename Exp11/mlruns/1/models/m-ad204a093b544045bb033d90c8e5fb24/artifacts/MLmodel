@@ -1,0 +1,24 @@
+artifact_path: file:C:/Vikas/Vikas/Clg projects/Lab/MLOP/exp11/mlruns/1/models/m-ad204a093b544045bb033d90c8e5fb24/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.8.0
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.1
+model_id: m-ad204a093b544045bb033d90c8e5fb24
+model_size_bytes: 7051
+model_uuid: m-ad204a093b544045bb033d90c8e5fb24
+prompts: null
+run_id: 1939d68f2fea48c8935a0dc3c624b957
+utc_time_created: '2026-12-13 17:00:38.329269'

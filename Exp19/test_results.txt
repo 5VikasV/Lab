@@ -1,0 +1,32 @@
+EXPERIMENT 19 - APPLICATION ACCESSIBILITY
+
+Security Group Configuration:
+Type: Custom TCP
+Port: 8501
+Source: 0.0.0.0/0
+
+Application URL:
+http://<PUBLIC_IP>:8501
+
+Test Input:
+House Area: 1500
+Number of Bedrooms: 3
+Age of House: 5
+
+Expected Prediction:
+Rs. 3,098,887.99
+
+Expected Health Check:
+HTTP/1.1 200 OK
+ok
+
+Test Results:
+1. Application accessible from computer: Pending
+2. House price prediction successful: Pending
+3. Health endpoint returns 200 OK: Pending
+4. Application accessible using mobile data: Pending
+
+Elastic IP Configuration:
+EC2 > Elastic IPs > Allocate Elastic IP address
+Actions > Associate Elastic IP address
+Select EC2 instance
